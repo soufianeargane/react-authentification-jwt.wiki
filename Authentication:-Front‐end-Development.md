@@ -5,7 +5,8 @@
 The frontend of the Livraison Marhaba application is built using the React library, offering a dynamic and interactive user interface.
 React Router:
 
-## React Router is utilized for managing routes and navigation within the React application. It enables seamless transitioning between different views and components, ensuring a smooth user experience.
+## React Router 
+utilized for managing routes and navigation within the React application. It enables seamless transitioning between different views and components, ensuring a smooth user experience.
 
 ## Axios:
 Axios is integrated into the frontend to facilitate HTTP requests to the backend. It is essential for fetching data from the server, sending user registration and login information, and handling responses from the backend.
